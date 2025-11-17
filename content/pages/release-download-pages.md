@@ -14,11 +14,11 @@ Material about Apache's policies on releases, mirrors, and download pages is <a 
 <li><a href="#questions">Questions?</a></li>
 </ul>
 
-<h2 id="links">Download links<a class="headerlink" href="#links" title="Permanent link">&para;</a></h2>
+<h2 id="links">Project Download Page links<a class="headerlink" href="#links" title="Permanent link">&para;</a></h2>
 
-  - Your project's download page can only link to release artifacts that your PMC has approved.
+  - The PMC's Project's Download Pages can only link to release artifacts that your PMC has approved.
   - Do not link to `dist.apache.org`.
-  - The download page must include a link to the source distribution. It may include links to binary distributions.
+  - The Project Download Page must include a link to the source distribution. It may include links to binary distributions.
   - Links to the mirrored distribution artifacts must not reference the main Apache download server. They should use the standard mechanisms to distribute the load between the mirrors. See below for details.
   - All links to checksums, detached signatures and public keys must reference the main Apache web site and should use `https://` (SSL). For example: `https://downloads.apache.org/httpd/KEYS`.
   - Old releases should be <a href="https://www.apache.org/legal/release-policy.html#how-to-archive" target="_blank">archived</a> and may be linked from the download page.
@@ -26,7 +26,7 @@ Material about Apache's policies on releases, mirrors, and download pages is <a 
   
 <h2 id="download-page">Your Apache project's download page<a class="headerlink" href="#download-page" title="Permanent link">&para;</a></h2>
 
-Your Apache project's download page:
+Your Apache Project Download Page:
 
   - must have at least one link to the current release. This link must use the "closer" utility. For example: `https://www.apache.org/dyn/closer.lua/PROJECT/VERSION/SOURCE-RELEASE`.
   - must have a link to the checksum and hash for the current release. These links must use direct links to the Apache distribution server. For example: `https://downloads.apache.org/PROJECT/VERSION/HASH-OR-CHECKSUM`.
